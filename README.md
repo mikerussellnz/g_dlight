@@ -7,13 +7,13 @@ A local Home Assistant integration for dLight lamp.
 | Operation | Support | Details |
 | --- | --- | --- |
 | Discovery | Supported | Discovers devices advertising the `_ged7._tcp.local.` Zeroconf/mDNS service. The discovered device is available for confirmation in the Home Assistant config flow. |
-| Manual setup | Not supported | Devices must be discovered automatically over Zeroconf/mDNS. |
+| Manual /WiFi setup | Not supported | Devices must be already connected to the WiFi and will be discovered automatically over Zeroconf/mDNS. |
 | On / off | Supported | Turns the light on or off through its Home Assistant light entity. |
 | Brightness | Supported | Reads and changes brightness in Home Assistant's `0-255` range. The integration maps brightness to the device's native `1-100` range. |
 | Color temperature | Supported | Reads and changes color temperature in Kelvin. The supported range is `2600-6000 K`. |
 | Combined control | Supported | Turning on the light can apply a brightness and/or color temperature supplied in the same Home Assistant action. |
 | State updates | Supported | Polls the device every 5 seconds for on/off, brightness, and color-temperature state. |
-| RGB / full-color control | Not supported | The entity exposes color temperature mode only. |
+| RGB / full-color control | Not supported | The lamp does not support RGB, only color temperature. |
 
 ## Setup
 
