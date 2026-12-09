@@ -1,0 +1,19 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Device is already configured",
+            "discovery_only": "dLight devices must be discovered automatically. Make sure the device is online and on the same network as Home Assistant."
+        },
+        "error": {
+            "cannot_connect": "Failed to connect",
+            "invalid_auth": "Invalid authentication",
+            "unknown": "Unexpected error"
+        },
+        "flow_title": "dLight ({device_id})",
+        "step": {
+            "discovery_confirm": {
+                "description": "Do you want to add dLight device ({device_id})?"
+            }
+        }
+    }
+}
